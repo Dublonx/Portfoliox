@@ -442,19 +442,6 @@ section {
     display: flex;
 }
 
-/* github graph - hide */
-/* .github-box {
-    margin-top: 16px;
-    width: 100%;
-    height: auto;
-}
-
-.github-box img {
-    width: 100%;
-    height: auto;
-    object-fit: cover;
-} */
-
 .experience-box {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
