@@ -86,3 +86,14 @@ const profileCardLink = document.querySelector('#profile-card-link');
 profileCardLink.addEventListener("click", () => {
     window.location.href = "https://dublonx.github.io/Profile-Card/";
 });
+
+// Philippine Local Time
+function updateClock() {
+    document.querySelector('#profileClock').textContent = new Date().toLocaleTimeString("en-PH", {
+        timeZone: "Asia/Manila"
+    })
+}
+
+updateClock();
+
+setInterval(updateClock, 1000)
