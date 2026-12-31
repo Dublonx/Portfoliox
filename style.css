@@ -83,6 +83,19 @@ body {
     transition: width 0.5s linear;
 }
 
+/* philippine local time */
+#profileClock {
+    font-family: var(--ff-text);
+    font-size: var(--sz-text-sm);
+    font-weight: 400;
+    color: var(--c-heading);
+}
+
+#profileClock::after {
+    content: " (Philippine Time)";
+    color: var(--c-text);
+}
+
 /* ============================================ */
 
 /* profile */
