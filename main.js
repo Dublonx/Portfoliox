@@ -18,14 +18,6 @@ overlay.onclick = () => {
     body.classList.remove("no-scroll");
 }
 
-// click - audio
-// const clickSound = new Audio("Assets/Audio/click.mp3");
-
-// document.addEventListener("click", () => {
-//    clickSound.currentTime = 0
-//    clickSound.play()
-// });
-
 // mouse glow
 const glow = document.querySelector(".mouse-glow");
 
