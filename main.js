@@ -88,4 +88,12 @@ function updateClock() {
 
 updateClock();
 
-setInterval(updateClock, 1000)
+setInterval(updateClock, 1000);
+
+// Get Updated Full Year :v
+const fDate = document.querySelector('#footerDate');
+
+let year = new Date();
+let updatedYear = year.getFullYear();
+
+fDate.textContent = updatedYear;
