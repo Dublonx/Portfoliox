@@ -681,6 +681,10 @@ footer {
     .experience-box {
         grid-template-columns: 1fr;
     }
+    
+    .experience-last {
+        grid-column: unset;
+    }
 
     /* education */
     .e-name,
