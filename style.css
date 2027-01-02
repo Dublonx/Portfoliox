@@ -450,6 +450,11 @@ section {
     margin-top: 16px;
 }
 
+.experience-last {
+    display: grid;
+    grid-column: span 2;
+}
+
 .e-box {
     display: flex;
     flex-direction: column;
